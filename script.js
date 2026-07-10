@@ -25,3 +25,45 @@ function calculate(){
     }
 }
 
+document.addEventListener("keydown",(e) =>{
+      const key=e.key;
+
+      if((key)>="0" && (key)<="9" || "*/+-.".includes(key)){
+        display.value+=key;
+      }
+
+      if(key==="Enter" || key ==="="){
+        display.value=eval(display.value);
+      }
+
+      if(key==="Backspace"){
+        display.value=display.value.slice(0,-1);
+      }
+      if(key=="Escape" || key==="Delete"){
+        display.value="";
+      }
+});
+
+function backspace(){
+    display.value=display.value.slice(0,-1);
+}
+
+function sqrt(){
+    display.value=Math.sqrt(display.value);
+}
+
+function square(){
+    display.value=Math.pow(display.value,2);
+}
+
+function pi(){
+    display.value+=Math.PI;
+}
+
+function perc(){
+    display.value=display.value/100;
+}
+
+function theme(){
+    document.body.classList.toggle("dark");
+}

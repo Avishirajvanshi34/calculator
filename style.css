@@ -4,27 +4,35 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: rgb(28, 3, 43);
+    body{
+    font-family:'Poppins',sans-serif;
+}
+    /* background-color:#0F172A ; */
+    background:linear-gradient(135deg,#091122,#0a1e55);
 }
 
 .calculator{
     width:500px;
     height: 500px;
     padding: 20px;
-    background-color: rgb(38, 127, 143);
-    border-radius: 15px;
+    background-color:#1E293B;
+    border-radius: 25px;
     border-color: black;
 
 }
 
-calculator:hover{
-    box-shadow: azure;
+.calculator:hover{
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
 }
 
 #display{
     width: 100%;
     height: 70px;
-    font-size: 30px;
+    font-size: 38px;
+    border-radius: 15px;
+    background: #0F172A;
+    color: white;
+    text-align: right;
 
 }
 
@@ -32,31 +40,95 @@ calculator:hover{
     display: grid;
     grid-template-columns: repeat(4,1fr);
     gap: 10px;
+    color: #334155;
+    border-radius: 18px;
+    
+
 }
 
 button{
-    width: 100px;
-    height:70px;
+    width: 70px;
+    height:50px;
     background-color: rgb(166, 189, 236);
-    color:rgb(34, 2, 30);
+    color:#F8FAFC;
     transition: 0.3s;
     font-size: 22px;
     /* font-weight:bold ; */
+    border-radius:50px;
 }
 button:hover{
-    box-shadow: 0 0 15px rgb(24, 87, 182);
-    background:rgb(173, 230, 245);
-    color:black;
-    /* transition: 0.3s; */
-    /* transform: scale(1.05); */
-    cursor: pointer;
-    height: 70px;
-    font-size: 22px;
-    
-    
+    box-shadow:0 0 15px rgb(24,87,182);
+     transform:translateY(-3px); 
+     /*button upr move */
+    cursor:pointer;
+    transform:rotate(-10deg); 
+   
 } 
 /* click glow */
 button:active{
-    box-shadow: 0 0 20px  rgb(249, 250, 185);
+    transform:scale(.95);
 
+}
+
+.cal{
+     background-color:#3B82F6;
+    color:white;
+    background: linear-gradient(45deg,#2563EB,#60A5FA);
+}
+.cal:hover{
+    background-color:#2563EB;
+    color: white;
+}
+
+.clear{
+      background-color:#EF4444;
+    color:white;
+}
+
+.clear:hover{
+       background-color:#DC2626;
+}
+
+.back{
+         background-color:#F59E0B;
+    color:white;
+}
+
+.back:hover{
+      background-color:#D97706;
+}
+
+@media(max-width:500px){
+
+.calculator{
+
+    width:320px;
+    height:auto;
+
+}
+
+button{
+
+    width:65px;
+    height:55px;
+    font-size:18px;
+
+}
+
+#display{
+
+    font-size:24px;
+
+}
+
+}
+
+.dark{
+background:#111;
+color:white;
+}
+
+.light{
+background:white;
+color:black;
 }
